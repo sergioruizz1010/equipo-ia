@@ -1,0 +1,7 @@
+{
+  "name": "equipo-ia",
+  "version": "1.0.0",
+  "description": "Web de agentes de IA que funciona con el proveedor de IA que elijas",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20.12" }
+}
